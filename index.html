@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Adventure</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Tela inicial -->
+
+    <section id="start-screen">
+
+
+        <div id="press-start">
+
+            Clique para começar
+            <br>não aprece as palvras, elas podem fugir.
+
+        </div>
+
+
+
+        <div id="title-content" class="hidden">
+
+
+            <h1>
+                Uma Pequena Aventura
+            </h1>
+
+
+
+            <button id="start-btn">
+
+                Começar
+
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <!-- Área principal do jogo -->
+
+
+    <main id="game" class="hidden">
+
+
+
+        <!-- Contador -->
+
+        <div id="counter">
+
+            Regiões exploradas:
+
+            <span id="progress">
+                0
+            </span>
+
+            /7
+
+        </div>
+
+
+
+
+
+
+        <!-- Mapa -->
+
+
+        <div id="map">
+
+
+            <!-- Regiões criadas pelo JavaScript -->
+
+
+            <!-- Castelo -->
+
+            <div id="castle" class="castle locked">
+
+             <img
+                id="tree"
+                src="assets/images/tree.png"
+                alt="Árvore">
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- Caixa de diálogo -->
+
+
+        <div id="dialogue" class="hidden">
+
+
+
+            <h2 id="author"></h2>
+
+
+
+
+            <div id="text-box">
+
+
+                <p id="dialogue-text"></p>
+
+
+
+                <button id="continue-btn">
+
+                    Continuar
+
+                </button>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Tela final -->
+
+
+        <div id="ending" class="hidden">
+
+
+            <h1>
+
+                PARABÉNS MEIO A MEIO!
+
+            </h1>
+
+
+
+
+            <p>
+
+                como ja disse uma vez, não sou bom com palavras, mas desejo tudo de bom pra ti, que seu dia seja otimo. e obrigado por ter aparecido do nada pra socializar comigo, serio tu se tornou uma das pessoas mais legaais que conheci. enfim, fiz esse presente pra ti, mais um vale palido pra sua coleção. -Oryel
+
+            </p>
+
+
+
+
+           
+
+
+
+
+            <button id="back-btn">
+
+                Voltar ao mapa
+
+            </button>
+
+
+
+        </div>
+
+
+
+    </main>
+
+
+
+
+
+
+
+    <!-- Áudios do jogo -->
+
+
+
+    <!-- Música da tela inicial -->
+
+    <audio id="titleMusic" loop>
+
+        <source src="assets/audio/titleMusic.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+    <!-- Música de exploração -->
+
+
+    <audio id="worldMusic" loop>
+
+        <source src="assets/audio/worldMusic.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+    <!-- Música final -->
+
+
+    <audio id="endingMusic">
+
+        <source src="assets/audio/endingMusic.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+
+    <!-- Som do texto -->
+
+
+    <audio id="dialogueSound">
+
+        <source src="assets/audio/dialogueSound.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,377 @@
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+
+    background:#111;
+
+    color:white;
+
+    font-family:Arial, sans-serif;
+
+    overflow:hidden;
+
+}
+
+#press-start1{ 
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    animation:pulse 1.5s infinite;
+
+}
+
+
+#title-content1{
+
+    text-align:center;
+
+    animation:fadeIn 1s ease;
+
+}
+
+
+@keyframes pulse{
+
+    0%{
+        opacity:.4;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.4;
+    }
+
+}
+
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Tela inicial */
+
+#start-screen{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+}
+
+
+h1{
+
+    font-size:45px;
+
+}
+
+
+
+button{
+
+    padding:15px 35px;
+
+    background:#222;
+
+    color:white;
+
+    border:2px solid white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* esconder */
+
+.hidden{
+
+    display:none!important;
+
+}
+
+
+
+/* Jogo */
+
+#game{
+
+    width:100vw;
+
+    height:100vh;
+
+}
+
+
+
+#counter{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    z-index:5;
+
+}
+
+
+
+/* MAPA */
+
+
+#map{
+
+    width:100%;
+
+    height:100%;
+
+
+    background:
+
+    linear-gradient(
+        45deg,
+        #416b45,
+        #25432b
+    );
+
+
+    position:relative;
+
+    transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 1.2s ease;
+
+    transform-origin:center center;
+
+}
+
+
+
+/* regiões */
+
+
+.region{
+
+    position:absolute;
+
+    cursor:pointer;
+
+}
+
+
+.leaf{
+
+    width:80px;
+
+    height:80px;
+
+    image-rendering:pixelated;
+
+    transition:0.5s;
+
+}
+
+.region:hover{
+
+    transform:scale(1.15);
+
+}
+
+
+.visited img{
+
+    opacity:0.8;
+
+}
+
+
+
+
+
+/* Castelo */
+
+#castle{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    cursor:pointer;
+
+}
+
+#tree{
+
+    width:150px;
+
+    image-rendering:pixelated;
+
+    transition:.5s;
+
+}
+
+#tree{
+    filter: grayscale(10%);
+}
+
+
+
+/* Dialogo */
+
+
+#dialogue{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.7);
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    z-index:10;
+
+}
+
+
+
+#character{
+
+    font-size:100px;
+
+}
+
+
+
+#text-box{
+
+    background:#111;
+
+    border:3px solid white;
+
+    padding:30px;
+
+    width:80%;
+
+    max-width:600px;
+
+}
+
+
+
+#dialogue-text{
+
+    min-height:60px;
+
+}
+
+
+
+/* Final */
+
+
+#ending{
+
+    position:absolute;
+
+    inset:0;
+
+    background:black;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    z-index:20;
+
+}
+
+
+
+
+
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(-100vh);
+
+    }
+
+
+    to{
+
+        transform:translateY(100vh);
+
+    }
+
+}
+
+.gallery-mode{
+
+    filter: grayscale(100%);
+
+    transition: 1s;
+
+}
